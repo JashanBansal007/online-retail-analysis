@@ -1,0 +1,5 @@
+order_band,customers,share_of_customers_pct,revenue,share_of_revenue_pct,avg_revenue_per_customer
+1. one order,1618,27.6,556000.0,3.3,344.0
+2. two to three,1604,27.4,1628322.0,9.5,1015.0
+3. four to nine,1669,28.5,3510114.0,20.6,2103.0
+4. ten or more,961,16.4,11374132.0,66.6,11836.0

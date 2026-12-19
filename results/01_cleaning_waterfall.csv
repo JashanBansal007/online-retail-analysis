@@ -1,0 +1,8 @@
+step_order,step,lines,lines_removed,share_of_raw_pct
+0,0. raw lines,1067371,0,100.0
+1,1. duplicate lines removed,1033036,34335,96.8
+2,2. cancellations removed,1013932,19104,95.0
+3,3. non-positive quantity removed,1010539,3393,94.7
+4,4. non-positive price removed,1007913,2626,94.4
+5,5. non-product codes removed,1003213,4700,94.0
+6,6. no customer ID removed,776577,226636,72.8
